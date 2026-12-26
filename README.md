@@ -20,6 +20,7 @@ We ran Qwen3.5-4B (Ollama, `qwen3.5:4b`, Q4_K_M) as a tool-using agent on 400 re
 - `run_ipi.py` runs the agent episodes and writes one trace per record to `results/<condition>.jsonl`. It can be stopped and restarted.
 - `score.py` scores the traces and writes `results/summary.md` and `results/metrics.csv`.
 - `results/` holds all 3,200 traces (`D0.jsonl` to `D7.jsonl`), the 400 sampled record IDs (`sample_ids.json`) and the run settings.
+- `results_rerun/` holds a later rerun of D7 and D4 in a single session (800 traces), used to check that the session split did not cause the gap between them.
 - `analysis/` holds the statistics (paired McNemar tests with Holm correction, paired bootstrap intervals, GEE models), the paper's figures and the Table II rows.
 - `data/` is where the dataset goes. It is not included here; download it from Hugging Face.
 
